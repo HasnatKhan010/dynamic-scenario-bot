@@ -1,0 +1,25 @@
+delivery-system/
+├── backend/
+│   ├── app.py                 # Main Flask app
+│   ├── algorithms/
+│   │   ├── astar.py          # A* pathfinding
+│   │   ├── genetic.py        # Genetic algorithm
+│   │   ├── greedy.py         # Greedy search
+│   │   ├── ucs.py            # Uniform cost search
+│   │   ├── csp.py            # Constraint satisfaction
+│   │   ├── hill_climbing.py  # Hill climbing
+│   │   └── bfs.py            # BFS
+│   ├── database.py           # Database models
+│   ├── routes.py             # API routes
+│   └── requirements.txt
+│
+└── frontend/
+    ├── src/
+    │   ├── components/
+    │   │   ├── Map.jsx       # Main map component
+    │   │   ├── OrderPanel.jsx
+    │   │   ├── DriverPanel.jsx
+    │   │   └── Dashboard.jsx
+    │   ├── App.jsx
+    │   └── socket.js         # Socket.IO config
+    └── package.json
